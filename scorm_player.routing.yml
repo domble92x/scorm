@@ -13,8 +13,7 @@ scorm_player.play:
       file:
         type: entity:file
 
-# The path inside the package is appended to this URL. ContentPathProcessor
-# moves it to a query parameter, because routes cannot match variable depths.
+# ContentPathProcessor maps /system/files/scorm-player/{file}/... to this route.
 scorm_player.content:
   path: '/scorm-player/{file}/content'
   defaults:

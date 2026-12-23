@@ -102,9 +102,9 @@ class ScormPlayerTest extends BrowserTestBase {
     $this->drupalGet('scorm-player/' . $file->id() . '/play');
     $this->assertSession()->elementAttributeContains('css', 'html', 'data-scorm-version', '1.2');
     $src = $this->assertSession()->elementExists('css', 'iframe')->getAttribute('src');
-    $this->assertStringEndsWith('/content/sub%20dir/index.html?a=1', $src);
+    $this->assertStringEndsWith('/system/files/scorm-player/' . $file->id() . '/sub%20dir/index.html?a=1', $src);
 
-    $base = 'scorm-player/' . $file->id() . '/content/';
+    $base = 'system/files/scorm-player/' . $file->id() . '/';
     $this->drupalGet($base . 'app.js');
     $this->assertSession()->statusCodeEquals(200);
     $this->assertSession()->responseHeaderContains('Content-Type', 'text/javascript');
@@ -112,7 +112,7 @@ class ScormPlayerTest extends BrowserTestBase {
     $this->assertSession()->responseHeaderEquals('X-Content-Type-Options', 'nosniff');
     $this->drupalGet($base . 'missing.js');
     $this->assertSession()->statusCodeEquals(404);
-    $this->drupalGet($base, ['query' => ['scorm_player_path' => '../../../settings.php']]);
+    $this->drupalGet('scorm-player/' . $file->id() . '/content', ['query' => ['scorm_player_path' => '../../../settings.php']]);
     $this->assertSession()->statusCodeEquals(404);
 
     // Visitors see published courses only.
