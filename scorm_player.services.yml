@@ -19,5 +19,7 @@ services:
 
   Drupal\scorm_player\PathProcessor\ContentPathProcessor:
     tags:
-      # After the language prefix was removed (300), like core's file paths.
-      - { name: path_processor_inbound, priority: 200 }
+      # After the language prefix was removed (300), but before core handles
+      # /system/files/ (200).
+      - { name: path_processor_inbound, priority: 250 }
+      - { name: path_processor_outbound, priority: 200 }

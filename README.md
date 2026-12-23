@@ -45,17 +45,20 @@ und `post_max_size` in PHP und `client_max_body_size` in nginx.
 
 ### nginx
 
-Die Kursdateien liefert Drupal aus, nicht der Webserver. Viele
-nginx-Konfigurationen beantworten Adressen mit `.js`, `.css` oder `.png` aber
-direkt mit 404. Der Kurs bleibt dann leer oder ohne Gestaltung. In dem Fall
-ergänzen, mit `^~`, damit die Regel Vorrang hat:
+Die Kursdateien liefert Drupal aus, nicht der Webserver. Ihre Adressen beginnen
+mit `/system/files/scorm-player/`. Konfigurationen für Drupal, zum Beispiel die
+von Wodby, leiten `/system/files/` für private Dateien schon an Drupal weiter.
+Eine eigene Regel ist dann nicht nötig.
 
-    location ^~ /scorm-player/ {
+Bleibt der Kurs trotzdem leer und fehlen `.js`- und `.css`-Dateien mit 404,
+fehlt diese Weiterleitung:
+
+    location ^~ /system/files/ {
       try_files $uri /index.php?$query_string;
     }
 
 Haben die Seiten ein Sprachpräfix, die Regel für jede Sprache wiederholen
-(`location ^~ /de/scorm-player/`).
+(`location ^~ /de/system/files/`).
 
 ## Sicherheit
 
