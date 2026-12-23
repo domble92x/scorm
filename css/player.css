@@ -1,0 +1,45 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, sans-serif;
+}
+
+.scorm-nav {
+  display: flex;
+  flex: none;
+  gap: 0.25rem;
+  max-height: 30%;
+  padding: 0.5rem;
+  overflow: auto;
+  border-bottom: 1px solid #ccc;
+}
+
+.scorm-nav a {
+  flex: none;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.25rem;
+  color: #1a4480;
+  text-decoration: none;
+}
+
+.scorm-nav a:hover {
+  background: #eef2f7;
+}
+
+.scorm-nav a[aria-current] {
+  color: #fff;
+  background: #1a4480;
+}
+
+.scorm-content {
+  flex: auto;
+  width: 100%;
+  min-height: 0;
+  border: 0;
+}

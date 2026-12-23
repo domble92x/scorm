@@ -1,0 +1,31 @@
+scorm_player.play:
+  path: '/scorm-player/{file}/play'
+  defaults:
+    _controller: '\Drupal\scorm_player\Controller\ScormPlayerController::play'
+    _disable_route_normalizer: 'TRUE'
+  requirements:
+    _custom_access: '\Drupal\scorm_player\Controller\ScormPlayerController::access'
+    file: '\d+'
+  methods: [GET]
+  options:
+    no_cache: TRUE
+    parameters:
+      file:
+        type: entity:file
+
+# The path inside the package is appended to this URL. ContentPathProcessor
+# moves it to a query parameter, because routes cannot match variable depths.
+scorm_player.content:
+  path: '/scorm-player/{file}/content'
+  defaults:
+    _controller: '\Drupal\scorm_player\Controller\ScormPlayerController::content'
+    _disable_route_normalizer: 'TRUE'
+  requirements:
+    _custom_access: '\Drupal\scorm_player\Controller\ScormPlayerController::access'
+    file: '\d+'
+  methods: [GET]
+  options:
+    no_cache: TRUE
+    parameters:
+      file:
+        type: entity:file

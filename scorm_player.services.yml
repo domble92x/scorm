@@ -1,0 +1,23 @@
+parameters:
+  scorm_player.skip_procedural_hook_scan: true
+
+services:
+  _defaults:
+    autowire: true
+
+  logger.channel.scorm_player:
+    parent: logger.channel_base
+    arguments: ['scorm_player']
+
+  Drupal\scorm_player\ManifestParser: ~
+
+  Drupal\scorm_player\PackageManager:
+    arguments:
+      $keyValueFactory: '@keyvalue'
+      $lock: '@lock'
+      $logger: '@logger.channel.scorm_player'
+
+  Drupal\scorm_player\PathProcessor\ContentPathProcessor:
+    tags:
+      # After the language prefix was removed (300), like core's file paths.
+      - { name: path_processor_inbound, priority: 200 }

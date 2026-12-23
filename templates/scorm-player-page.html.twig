@@ -1,0 +1,34 @@
+{#
+/**
+ * @file
+ * Standalone page that offers the SCORM API and loads the course in a frame.
+ *
+ * Available variables:
+ * - langcode: Language of the page.
+ * - version: '1.2', '2004' or empty if the manifest does not name it.
+ * - title: Title of the course.
+ * - items: Parts of the course, each with "title" and "url".
+ * - css, js: URLs of the player assets.
+ */
+#}
+<!DOCTYPE html>
+<html lang="{{ langcode }}" data-scorm-version="{{ version }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="{{ css }}">
+  <script src="{{ js }}"></script>
+</head>
+<body>
+  {% if items|length > 1 %}
+    <nav class="scorm-nav" aria-label="{{ 'Course parts'|t }}">
+      {% for item in items %}
+        <a href="{{ item.url }}" target="scorm-content"{% if loop.first %} aria-current="true"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  {% endif %}
+  <iframe class="scorm-content" name="scorm-content" src="{{ items[0].url }}" title="{{ title }}" allow="autoplay; fullscreen" allowfullscreen></iframe>
+</body>
+</html>

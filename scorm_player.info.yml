@@ -1,0 +1,12 @@
+name: SCORM Player
+type: module
+description: 'Unpacks uploaded SCORM packages (.scorm, .zip) and plays them in the browser. Results are not stored.'
+package: Custom
+version: 1.0.0
+core_version_requirement: ^11.4
+php: 8.3
+dependencies:
+  - drupal:field
+  - drupal:file
+'interface translation project': scorm_player
+'interface translation server pattern': modules/custom/scorm_player/translations/%project.%language.po

@@ -1,0 +1,5 @@
+formatter:
+  version: VERSION
+  css:
+    component:
+      css/formatter.css: {}
