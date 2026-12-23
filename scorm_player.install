@@ -1,0 +1,18 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the SCORM Player module.
+ */
+
+declare(strict_types=1);
+
+use Drupal\scorm_player\PackageManager;
+
+/**
+ * Implements hook_uninstall().
+ */
+function scorm_player_uninstall(): void {
+  // Uploaded packages stay. Only the unpacked copies are removed.
+  \Drupal::service(PackageManager::class)->deleteAll();
+}

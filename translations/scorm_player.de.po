@@ -1,0 +1,101 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: scorm_player\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "SCORM Player"
+msgstr "SCORM-Player"
+
+msgid "SCORM player"
+msgstr "SCORM-Player"
+
+msgid "Upload SCORM packages"
+msgstr "SCORM-Pakete hochladen"
+
+msgid "SCORM packages contain JavaScript that runs on this site with the rights of whoever opens the course. Only grant this to people you trust."
+msgstr "SCORM-Pakete enthalten JavaScript, das auf dieser Website mit den Rechten der Person läuft, die den Kurs öffnet. Nur an vertrauenswürdige Personen vergeben."
+
+msgid "Unpacks uploaded SCORM packages (.scorm, .zip) and plays them in the browser. Results are not stored."
+msgstr "Entpackt hochgeladene SCORM-Pakete (.scorm, .zip) und spielt sie im Browser ab. Ergebnisse werden nicht gespeichert."
+
+msgid "The file imsmanifest.xml is not valid XML."
+msgstr "Die Datei imsmanifest.xml ist kein gültiges XML."
+
+msgid "The file imsmanifest.xml does not name a start file."
+msgstr "Die Datei imsmanifest.xml nennt keine Startdatei."
+
+msgid "The start file %file is not part of the package."
+msgstr "Die Startdatei %file ist nicht im Paket enthalten."
+
+msgid "Private file directory missing"
+msgstr "Privates Dateiverzeichnis fehlt"
+
+msgid "SCORM packages are unpacked to the private file directory. Set <code>$settings['file_private_path']</code> in settings.php to a directory outside the web root and rebuild the cache."
+msgstr "SCORM-Pakete werden in das private Dateiverzeichnis entpackt. Setze <code>$settings['file_private_path']</code> in der settings.php auf ein Verzeichnis außerhalb des Webroots und leere den Cache."
+
+msgid "PHP extension missing"
+msgstr "PHP-Erweiterung fehlt"
+
+msgid "SCORM packages can only be unpacked with the PHP extension \"zip\"."
+msgstr "SCORM-Pakete können nur mit der PHP-Erweiterung „zip“ entpackt werden."
+
+msgid "The file is not a readable ZIP archive."
+msgstr "Die Datei ist kein lesbares ZIP-Archiv."
+
+msgid "The package contains more than @count files."
+msgstr "Das Paket enthält mehr als @count Dateien."
+
+msgid "The package contains the unsafe path %path."
+msgstr "Das Paket enthält den unsicheren Pfad %path."
+
+msgid "The package contains the file %path. This file type is not allowed."
+msgstr "Das Paket enthält die Datei %path. Dieser Dateityp ist nicht erlaubt."
+
+msgid "The package is protected with a password."
+msgstr "Das Paket ist mit einem Passwort geschützt."
+
+msgid "The file imsmanifest.xml is missing at the top level of the package. Zip the content of the course folder, not the folder itself."
+msgstr "Die Datei imsmanifest.xml fehlt auf der obersten Ebene des Pakets. Zippe den Inhalt des Kursordners, nicht den Ordner selbst."
+
+msgid "The file imsmanifest.xml is too large."
+msgstr "Die Datei imsmanifest.xml ist zu groß."
+
+msgid "The private file directory is not configured."
+msgstr "Das private Dateiverzeichnis ist nicht konfiguriert."
+
+msgid "The unpacked package is larger than @size MB."
+msgstr "Das entpackte Paket ist größer als @size MB."
+
+msgid "The file %path could not be unpacked."
+msgstr "Die Datei %path konnte nicht entpackt werden."
+
+msgid "pixels"
+msgstr "Pixel"
+
+msgid "Height: @height pixels"
+msgstr "Höhe: @height Pixel"
+
+msgid "Course parts"
+msgstr "Kursteile"
+
+msgid "Open course in a new tab"
+msgstr "Kurs in neuem Tab öffnen"
+
+msgid "This course is not available yet. The content has to be saved again."
+msgstr "Dieser Kurs ist noch nicht verfügbar. Der Inhalt muss erneut gespeichert werden."
+
+msgid "Unpack files as SCORM packages"
+msgstr "Dateien als SCORM-Pakete entpacken"
+
+msgid "Allow the file extensions \"scorm\" and \"zip\" above. Then select the format \"SCORM player\" under \"Manage display\". Uploading requires the permission \"Upload SCORM packages\"."
+msgstr "Erlaube oben die Dateiendungen „scorm“ und „zip“. Wähle danach unter „Anzeige verwalten“ das Format „SCORM-Player“. Zum Hochladen ist die Berechtigung „SCORM-Pakete hochladen“ nötig."
+
+msgid "You are not allowed to upload SCORM packages."
+msgstr "Du darfst keine SCORM-Pakete hochladen."
+
+msgid "The SCORM package %file was not unpacked: @reason"
+msgstr "Das SCORM-Paket %file wurde nicht entpackt: @reason"

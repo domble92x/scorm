@@ -1,0 +1,4 @@
+upload scorm packages:
+  title: 'Upload SCORM packages'
+  description: 'SCORM packages contain JavaScript that runs on this site with the rights of whoever opens the course. Only grant this to people you trust.'
+  restrict access: true

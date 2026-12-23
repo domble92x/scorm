@@ -1,0 +1,12 @@
+{
+    "name": "custom/scorm_player",
+    "description": "Unpacks uploaded SCORM packages and plays them in the browser.",
+    "type": "drupal-custom-module",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.3",
+        "ext-dom": "*",
+        "ext-zip": "*",
+        "drupal/core": "^11.4"
+    }
+}
